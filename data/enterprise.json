@@ -1,0 +1,199 @@
+{
+  "employees": [
+    {
+      "id": "E1001",
+      "name": "Nimal Perera",
+      "title": "Payments Platform Lead",
+      "department": "payments",
+      "email": "nimal.perera@northwind.example",
+      "on_call": true
+    },
+    {
+      "id": "E1002",
+      "name": "Sara Fernando",
+      "title": "SRE Manager",
+      "department": "platform",
+      "email": "sara.fernando@northwind.example",
+      "on_call": false
+    },
+    {
+      "id": "E1003",
+      "name": "Kavindu Silva",
+      "title": "Security Engineer",
+      "department": "security",
+      "email": "kavindu.silva@northwind.example",
+      "on_call": true
+    },
+    {
+      "id": "E1004",
+      "name": "Anushka Jayasinghe",
+      "title": "Product Owner, Instant Transfers",
+      "department": "payments",
+      "email": "anushka.j@northwind.example",
+      "on_call": false
+    },
+    {
+      "id": "E1005",
+      "name": "Dilan Wickrama",
+      "title": "HR Systems Manager",
+      "department": "hr",
+      "email": "dilan.w@northwind.example",
+      "on_call": false
+    },
+    {
+      "id": "E1006",
+      "name": "Ruwani de Mel",
+      "title": "Card Services Engineer",
+      "department": "cards",
+      "email": "ruwani.dm@northwind.example",
+      "on_call": true
+    }
+  ],
+  "services": [
+    {
+      "name": "card-auth-service",
+      "owner": "E1001",
+      "tier": 1,
+      "department": "payments",
+      "dependencies": [
+        "payments-ledger-db",
+        "visa-network",
+        "mastercard-network"
+      ],
+      "slo": "99.99%"
+    },
+    {
+      "name": "payment-gateway",
+      "owner": "E1001",
+      "tier": 1,
+      "department": "payments",
+      "dependencies": [
+        "clearing-switch"
+      ],
+      "slo": "99.95%"
+    },
+    {
+      "name": "instant-transfer-service",
+      "owner": "E1004",
+      "tier": 1,
+      "department": "payments",
+      "dependencies": [
+        "core-banking-adapter"
+      ],
+      "slo": "99.95%"
+    },
+    {
+      "name": "bill-payment-service",
+      "owner": "E1001",
+      "tier": 2,
+      "department": "payments",
+      "dependencies": [
+        "payments-ledger-db"
+      ],
+      "slo": "99.9%"
+    },
+    {
+      "name": "wallet-tokenization",
+      "owner": "E1006",
+      "tier": 1,
+      "department": "cards",
+      "dependencies": [
+        "token-vault"
+      ],
+      "slo": "99.95%"
+    },
+    {
+      "name": "hr-portal",
+      "owner": "E1005",
+      "tier": 3,
+      "department": "hr",
+      "dependencies": [
+        "hr-db"
+      ],
+      "slo": "99.5%"
+    }
+  ],
+  "incidents": [
+    {
+      "id": "INC-2025-003",
+      "date": "2025-01-14",
+      "title": "Card payment authorisations failing at peak",
+      "service": "card-auth-service",
+      "severity": "SEV1",
+      "root_cause_category": "Database connection pool exhaustion",
+      "status": "closed"
+    },
+    {
+      "id": "INC-2025-011",
+      "date": "2025-02-27",
+      "title": "Payment gateway TLS handshake failures",
+      "service": "payment-gateway",
+      "severity": "SEV1",
+      "root_cause_category": "Expired TLS certificate",
+      "status": "closed"
+    },
+    {
+      "id": "INC-2025-019",
+      "date": "2025-04-08",
+      "title": "Instant transfers stuck in pending state",
+      "service": "instant-transfer-service",
+      "severity": "SEV2",
+      "root_cause_category": "Unsafe configuration rollout",
+      "status": "closed"
+    },
+    {
+      "id": "INC-2025-024",
+      "date": "2025-05-19",
+      "title": "Card network timeouts during Visa maintenance window",
+      "service": "card-auth-service",
+      "severity": "SEV2",
+      "root_cause_category": "Third-party card network timeout",
+      "status": "closed"
+    },
+    {
+      "id": "INC-2025-031",
+      "date": "2025-07-02",
+      "title": "Bill payments failing after database failover",
+      "service": "bill-payment-service",
+      "severity": "SEV2",
+      "root_cause_category": "Database connection pool exhaustion",
+      "status": "closed"
+    },
+    {
+      "id": "INC-2025-038",
+      "date": "2025-08-21",
+      "title": "Merchant settlement file rejected by clearing house",
+      "service": "settlement-batch",
+      "severity": "SEV3",
+      "root_cause_category": "Unsafe configuration rollout",
+      "status": "closed"
+    },
+    {
+      "id": "INC-2025-044",
+      "date": "2025-10-03",
+      "title": "Mobile wallet payments failing - certificate chain error",
+      "service": "wallet-tokenization",
+      "severity": "SEV2",
+      "root_cause_category": "Expired TLS certificate",
+      "status": "closed"
+    },
+    {
+      "id": "INC-2025-052",
+      "date": "2025-11-18",
+      "title": "Card authorisation latency spike during Black Friday",
+      "service": "card-auth-service",
+      "severity": "SEV2",
+      "root_cause_category": "Database connection pool exhaustion",
+      "status": "closed"
+    },
+    {
+      "id": "INC-2025-027",
+      "date": "2025-06-30",
+      "title": "HR portal unavailable during payroll run",
+      "service": "hr-portal",
+      "severity": "SEV3",
+      "root_cause_category": "Capacity planning",
+      "status": "closed"
+    }
+  ]
+}

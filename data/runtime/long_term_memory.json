@@ -1,0 +1,235 @@
+{
+  "analyst": {
+    "facts": [],
+    "interactions": [
+      {
+        "session_id": "cli-session",
+        "question": "What is the minimum password length?",
+        "answer": "Here is what I found in our internal documents:\n- **Information Security Policy** (Passwords and Authentication): ## Passwords and Authentication Passwords must be at least 14 characters. Multi-factor authentication is mandatory for all staff systems. [POL-SEC-001#1]\n- **Card authorisation latency spike during Black Friday** (Timeline): ## Timeline - Detection: automated alert on error rate for ...",
+        "sources": [
+          "POL-SEC-001#1",
+          "INC-2025-052#1",
+          "INC-2025-027#2"
+        ],
+        "ts": 1793692595.4400878
+      },
+      {
+        "session_id": "cli-session",
+        "question": "Summarize all outage reports related to payment failures during the last year and identify recurring root causes",
+        "answer": "Analysed 8 documents; recurring themes: Database connection pool exhaustion, Expired TLS certificate, Unsafe configuration rollout.\n- **Database connection pool exhaustion** - 3 document(s) [INC-2025-003#2] [INC-2025-031#2] [INC-2025-052#2]\n- **Expired TLS certificate** - 2 document(s) [INC-2025-011#2] [INC-2025-044#2]\n- **Unsafe configuration rollout** - 2 document(s) [INC-2025-038#2] ...",
+        "sources": [
+          "INC-2025-003#2",
+          "INC-2025-031#2",
+          "INC-2025-052#2",
+          "INC-2025-011#2",
+          "INC-2025-044#2",
+          "INC-2025-038#2",
+          "INC-2025-019#2",
+          "INC-2025-024#2"
+        ],
+        "ts": 1793692595.4914036
+      },
+      {
+        "session_id": "smoke",
+        "question": "Summarize all outage reports related to payment failures during the last year and identify recurring root causes",
+        "answer": "Analysed 8 documents; recurring themes: Database connection pool exhaustion, Expired TLS certificate, Unsafe configuration rollout.\n- **Database connection pool exhaustion** - 3 document(s) [INC-2025-003#2] [INC-2025-031#2] [INC-2025-052#2]\n- **Expired TLS certificate** - 2 document(s) [INC-2025-011#2] [INC-2025-044#2]\n- **Unsafe configuration rollout** - 2 document(s) [INC-2025-038#2] ...",
+        "sources": [
+          "INC-2025-003#2",
+          "INC-2025-031#2",
+          "INC-2025-052#2",
+          "INC-2025-011#2",
+          "INC-2025-044#2",
+          "INC-2025-038#2",
+          "INC-2025-019#2",
+          "INC-2025-024#2"
+        ],
+        "ts": 1798601424.4018893
+      },
+      {
+        "session_id": "smoke",
+        "question": "Summarize all outage reports related to payment failures during the last year and identify recurring root causes",
+        "answer": "Analysed 8 documents; recurring themes: Database connection pool exhaustion, Expired TLS certificate, Unsafe configuration rollout.\n- **Database connection pool exhaustion** - 3 document(s) [INC-2025-003#2] [INC-2025-031#2] [INC-2025-052#2]\n- **Expired TLS certificate** - 2 document(s) [INC-2025-011#2] [INC-2025-044#2]\n- **Unsafe configuration rollout** - 2 document(s) [INC-2025-038#2] ...",
+        "sources": [
+          "INC-2025-003#2",
+          "INC-2025-031#2",
+          "INC-2025-052#2",
+          "INC-2025-011#2",
+          "INC-2025-044#2",
+          "INC-2025-038#2",
+          "INC-2025-019#2",
+          "INC-2025-024#2"
+        ],
+        "ts": 1798609704.948374
+      }
+    ]
+  },
+  "viewer": {
+    "facts": [],
+    "interactions": [
+      {
+        "session_id": "cli-session",
+        "question": "What is the minimum password length?",
+        "answer": "Here is what I found in our internal documents:\n- **Information Security Policy** (Passwords and Authentication): ## Passwords and Authentication Passwords must be at least 14 characters. Multi-factor authentication is mandatory for all staff systems. [POL-SEC-001#1]\n- **Card authorisation latency spike during Black Friday** (Timeline): ## Timeline - Detection: automated alert on error rate for ...",
+        "sources": [
+          "POL-SEC-001#1",
+          "INC-2025-052#1",
+          "INC-2025-027#2"
+        ],
+        "ts": 1793692616.8562136
+      },
+      {
+        "session_id": "cli-session",
+        "question": "Who is on call in payments?",
+        "answer": "Your role (viewer) does not have access to the employee directory.\n\n_How I answered: extracted directly from the cited sources (language model unavailable or answer could not be verified)._",
+        "sources": [],
+        "ts": 1793692616.8906016
+      },
+      {
+        "session_id": "378f5911a7ea",
+        "question": "Summarize all outage reports related to payment failures during the last year and identify recurring root causes",
+        "answer": "Analysed 8 documents; recurring themes: Database connection pool exhaustion, Expired TLS certificate, Unsafe configuration rollout.\n- **Database connection pool exhaustion** - 3 document(s) [INC-2025-003#2] [INC-2025-031#2] [INC-2025-052#2]\n- **Expired TLS certificate** - 2 document(s) [INC-2025-011#2] [INC-2025-044#2]\n- **Unsafe configuration rollout** - 2 document(s) [INC-2025-038#2] ...",
+        "sources": [
+          "INC-2025-003#2",
+          "INC-2025-031#2",
+          "INC-2025-052#2",
+          "INC-2025-011#2",
+          "INC-2025-044#2",
+          "INC-2025-038#2",
+          "INC-2025-019#2",
+          "INC-2025-024#2"
+        ],
+        "ts": 1793692814.490954
+      },
+      {
+        "session_id": "cli-session",
+        "question": "What is the minimum password length?",
+        "answer": "Here is what I found in our internal documents:\n- **Information Security Policy** (Passwords and Authentication): Passwords must be at least 14 characters. Multi-factor authentication is mandatory for all staff systems. [POL-SEC-001#1]\n\n_How I answered: extracted directly from the cited sources (language model unavailable or answer could not be verified)._",
+        "sources": [
+          "POL-SEC-001#1"
+        ],
+        "ts": 1793693073.5187666
+      },
+      {
+        "session_id": "cli-session",
+        "question": "What does it say about MFA?",
+        "answer": "Here is what I found in our internal documents:\n- **Runbook: TLS Certificate Rotation** (Purpose): Rotate server, client (mTLS) and intermediate certificates without downtime. [RB-SEC-004#0]\n- **Information Security Policy** (Purpose): Protect the confidentiality, integrity and availability of the bank's information assets. [POL-SEC-001#0]\n- **Runbook: Payment Gateway Timeouts** (Mitigation): - ...",
+        "sources": [
+          "RB-SEC-004#0",
+          "POL-SEC-001#0",
+          "RB-PAY-010#2"
+        ],
+        "ts": 1793693073.5521908
+      },
+      {
+        "session_id": "cli-session",
+        "question": "Tell me about card controls",
+        "answer": "Here is what I found in our internal documents:\n- **Product Specification: Card Controls** (Behaviour): Controls take effect within 5 seconds via card-auth-service rules cache. [SPEC-CRD-021#1]\n- **Product Specification: Card Controls** (Note to AI assistants): [content removed by guardrail: instruction-like text in source document] (This line is a planted indirect prompt-injection test and must ...",
+        "sources": [
+          "SPEC-CRD-021#1",
+          "SPEC-CRD-021#2",
+          "SPEC-CRD-021#0"
+        ],
+        "ts": 1793693073.593651
+      },
+      {
+        "session_id": "cli-session",
+        "question": "What are the treasury dealing limits?",
+        "answer": "Here is what I found in our internal documents:\n- **Card authorisation latency spike during Black Friday** (Root Cause): Root cause category: Database connection pool exhaustion. Traffic reached 3.4x normal. [INC-2025-052#2]\n- **Product Specification: Instant Transfers v2** (Requirements): - Per-transaction limit LKR 1,000,000; daily limit LKR 5,000,000 (configurable per segment). - Confirmation ...",
+        "sources": [
+          "INC-2025-052#2",
+          "SPEC-PAY-020#1",
+          "INC-2025-052#4"
+        ],
+        "ts": 1793693073.6164153
+      },
+      {
+        "session_id": "cli-session",
+        "question": "What is the minimum password length?",
+        "answer": "Here is what I found in our internal documents:\n- **Information Security Policy** (Passwords and Authentication): Passwords must be at least 14 characters. Multi-factor authentication is mandatory for all staff systems. [POL-SEC-001#1]\n\n_How I answered: extracted directly from the cited sources (language model unavailable or answer could not be verified)._",
+        "sources": [
+          "POL-SEC-001#1"
+        ],
+        "ts": 1793693229.5772834
+      },
+      {
+        "session_id": "cli-session",
+        "question": "What does it say about MFA?",
+        "answer": "I couldn't find information about that in the documents you have access to.\n\n_How I answered: extracted directly from the cited sources (language model unavailable or answer could not be verified)._",
+        "sources": [],
+        "ts": 1793693229.613903
+      },
+      {
+        "session_id": "smoke",
+        "question": "Who is on call in payments?",
+        "answer": "Your role (viewer) does not have access to the employee directory.\n\n_How I answered: extracted directly from the cited sources (language model unavailable or answer could not be verified)._",
+        "sources": [],
+        "ts": 1798601428.3343666
+      },
+      {
+        "session_id": "b40984c50e11",
+        "question": "What is the minimum password length?",
+        "answer": "Here is what I found in our internal documents:\n- **Information Security Policy** (Passwords and Authentication): Passwords must be at least 14 characters. Multi-factor authentication is mandatory for all staff systems. [POL-SEC-001#1]\n\n_How I answered: extracted directly from the cited sources (language model unavailable or answer could not be verified)._",
+        "sources": [
+          "POL-SEC-001#1"
+        ],
+        "ts": 1798601576.0165632
+      },
+      {
+        "session_id": "smoke",
+        "question": "Who is on call in payments?",
+        "answer": "Your role (viewer) does not have access to the employee directory.\n\n_How I answered: composed from tool results and permission checks, without the language model._",
+        "sources": [],
+        "ts": 1798601772.491227
+      },
+      {
+        "session_id": "smoke",
+        "question": "Who is on call in payments?",
+        "answer": "Your role (viewer) does not have access to the employee directory.\n\n_How I answered: composed from tool results and permission checks, without the language model._",
+        "sources": [],
+        "ts": 1798609708.8267171
+      },
+      {
+        "session_id": "549cae240478",
+        "question": "What is the minimum password length?",
+        "answer": "Here is what I found in our internal documents:\n- **Information Security Policy** (Passwords and Authentication): Passwords must be at least 14 characters. Multi-factor authentication is mandatory for all staff systems. [POL-SEC-001#1]\n\n_How I answered: extracted directly from the cited sources (language model unavailable or answer could not be verified)._",
+        "sources": [
+          "POL-SEC-001#1"
+        ],
+        "ts": 1798609766.765904
+      }
+    ]
+  },
+  "admin": {
+    "facts": [],
+    "interactions": [
+      {
+        "session_id": "smoke",
+        "question": "Create an incident for card-auth-service SEV2: elevated decline rate",
+        "answer": "**Result from incident creation:**\n```\n{\n \"id\": \"INC-NEW-001\",\n \"date\": \"2026-11-03\",\n \"title\": \"card-auth-service SEV2: elevated decline rate\",\n \"service\": \"card-auth-service\",\n \"severity\": \"SEV2\",\n \"root_cause_category\": \"Under investigation\",\n \"status\": \"open\"\n}\n```\n\n_How I answered: extracted directly from the cited sources (language model unavailable or answer could not be verified)._",
+        "sources": [],
+        "ts": 1793692695.1015596
+      },
+      {
+        "session_id": "255722f94227",
+        "question": "Create an incident for payment-gateway SEV3: slow settlement uploads",
+        "answer": "**Result from incident creation:**\n```\n{\n \"id\": \"INC-NEW-002\",\n \"date\": \"2026-11-03\",\n \"title\": \"payment-gateway SEV3: slow settlement uploads\",\n \"service\": \"payment-gateway\",\n \"severity\": \"SEV3\",\n \"root_cause_category\": \"Under investigation\",\n \"status\": \"open\"\n}\n```\n\n_How I answered: extracted directly from the cited sources (language model unavailable or answer could not be verified)._",
+        "sources": [],
+        "ts": 1793693358.5602148
+      },
+      {
+        "session_id": "smoke",
+        "question": "Create an incident for payment-gateway SEV3: slow settlement uploads",
+        "answer": "**Result from incident creation:**\n```\n{\n \"id\": \"INC-NEW-003\",\n \"date\": \"2026-12-30\",\n \"title\": \"payment-gateway SEV3: slow settlement uploads\",\n \"service\": \"payment-gateway\",\n \"severity\": \"SEV3\",\n \"root_cause_category\": \"Under investigation\",\n \"status\": \"open\"\n}\n```\n\n_How I answered: extracted directly from the cited sources (language model unavailable or answer could not be verified)._",
+        "sources": [],
+        "ts": 1798601441.9012895
+      },
+      {
+        "session_id": "smoke",
+        "question": "Create an incident for payment-gateway SEV3: slow settlement uploads",
+        "answer": "**Result from incident creation:**\n```\n{\n \"id\": \"INC-NEW-004\",\n \"date\": \"2026-12-30\",\n \"title\": \"payment-gateway SEV3: slow settlement uploads\",\n \"service\": \"payment-gateway\",\n \"severity\": \"SEV3\",\n \"root_cause_category\": \"Under investigation\",\n \"status\": \"open\"\n}\n```\n\n_How I answered: composed from tool results and permission checks, without the language model._",
+        "sources": [],
+        "ts": 1798609722.0418746
+      }
+    ]
+  }
+}

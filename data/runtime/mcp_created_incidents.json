@@ -1,0 +1,38 @@
+[
+  {
+    "id": "INC-NEW-001",
+    "date": "2026-11-03",
+    "title": "card-auth-service SEV2: elevated decline rate",
+    "service": "card-auth-service",
+    "severity": "SEV2",
+    "root_cause_category": "Under investigation",
+    "status": "open"
+  },
+  {
+    "id": "INC-NEW-002",
+    "date": "2026-11-03",
+    "title": "payment-gateway SEV3: slow settlement uploads",
+    "service": "payment-gateway",
+    "severity": "SEV3",
+    "root_cause_category": "Under investigation",
+    "status": "open"
+  },
+  {
+    "id": "INC-NEW-003",
+    "date": "2026-12-30",
+    "title": "payment-gateway SEV3: slow settlement uploads",
+    "service": "payment-gateway",
+    "severity": "SEV3",
+    "root_cause_category": "Under investigation",
+    "status": "open"
+  },
+  {
+    "id": "INC-NEW-004",
+    "date": "2026-12-30",
+    "title": "payment-gateway SEV3: slow settlement uploads",
+    "service": "payment-gateway",
+    "severity": "SEV3",
+    "root_cause_category": "Under investigation",
+    "status": "open"
+  }
+]
